@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "agent-spec-diff": {
+      "url": "https://agent-spec-diff-production.up.railway.app/mcp"
+    }
+  }
+}

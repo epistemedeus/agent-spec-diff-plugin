@@ -1,0 +1,20 @@
+{
+  "name": "agent-spec-diff",
+  "displayName": "Agent-Spec-Diff",
+  "version": "1.0.0",
+  "description": "Breaking change and silent semantic risk detection for OpenAPI and MCP",
+  "author": {
+    "name": "SameDayDesk"
+  },
+  "homepage": "https://agent-spec-diff-production.up.railway.app",
+  "repository": "https://github.com/epistemedeus/agent-spec-diff-plugin",
+  "license": "MIT",
+  "logo": "assets/logo.svg",
+  "keywords": [
+    "mcp",
+    "openapi",
+    "diff",
+    "schema"
+  ],
+  "mcpServers": "./mcp.json"
+}
